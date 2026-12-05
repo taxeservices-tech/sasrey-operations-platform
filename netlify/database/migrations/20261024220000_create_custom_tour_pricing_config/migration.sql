@@ -1,4 +1,4 @@
-﻿CREATE TABLE IF NOT EXISTS custom_tour_pricing_config (
+CREATE TABLE IF NOT EXISTS custom_tour_pricing_config (
   id BIGSERIAL PRIMARY KEY,
   version INTEGER NOT NULL UNIQUE CHECK (version > 0),
   usd_exchange_rate NUMERIC(12, 4) NOT NULL CHECK (usd_exchange_rate > 0),
