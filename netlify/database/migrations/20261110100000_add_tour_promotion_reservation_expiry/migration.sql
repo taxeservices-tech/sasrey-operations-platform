@@ -1,5 +1,3 @@
-﻿BEGIN;
-
 ALTER TABLE public.tour_promotion_redemptions
     ADD COLUMN reservation_expires_at TIMESTAMPTZ;
 
@@ -21,5 +19,3 @@ ALTER TABLE public.tour_promotion_redemptions
 CREATE INDEX idx_tour_promotion_redemptions_active_expiry
     ON public.tour_promotion_redemptions (reservation_expires_at)
     WHERE status = 'reserved';
-
-COMMIT;

@@ -1,5 +1,3 @@
-BEGIN;
-
 CREATE TABLE public.custom_tour_activity_categories (
     id BIGSERIAL PRIMARY KEY,
     category_name VARCHAR(120) NOT NULL UNIQUE,
@@ -83,5 +81,3 @@ AND NOT EXISTS (
     FROM public.custom_tour_activity_catalogue existing
     WHERE LOWER(existing.activity_name) = LOWER('Dunn''s River Falls')
 );
-
-COMMIT;

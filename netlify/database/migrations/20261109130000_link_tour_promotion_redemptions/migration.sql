@@ -1,5 +1,3 @@
-﻿BEGIN;
-
 ALTER TABLE public.tour_promotion_redemptions
     ADD COLUMN IF NOT EXISTS promotion_id BIGINT;
 
@@ -24,5 +22,3 @@ $$;
 CREATE INDEX IF NOT EXISTS
     idx_tour_promotion_redemptions_promotion_id
 ON public.tour_promotion_redemptions (promotion_id);
-
-COMMIT;

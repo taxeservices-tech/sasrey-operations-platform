@@ -1,5 +1,3 @@
-BEGIN;
-
 INSERT INTO public.custom_tour_activity_catalogue (
     activity_name,
     category_id,
@@ -39,5 +37,3 @@ WHERE NOT EXISTS (
     FROM public.custom_tour_activity_catalogue existing
     WHERE LOWER(existing.activity_name) = LOWER(seed.activity_name)
 );
-
-COMMIT;

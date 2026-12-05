@@ -1,5 +1,3 @@
-﻿BEGIN;
-
 -- ============================================================
 -- 1. DRIVER ACCOUNT MAPPING TABLE
 -- ============================================================
@@ -132,7 +130,3 @@ ON public.driver_account_mappings
 FOR EACH ROW
 EXECUTE FUNCTION
   public.set_driver_account_mapping_updated_at();
-
-
-COMMIT;
-

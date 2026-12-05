@@ -1,5 +1,3 @@
-﻿BEGIN;
-
 ALTER TABLE public.custom_tour_pricing_config
 ADD COLUMN IF NOT EXISTS maximum_meal_duration_minutes
 INTEGER NOT NULL DEFAULT 120;
@@ -20,5 +18,3 @@ BEGIN
     );
   END IF;
 END $$;
-
-COMMIT;

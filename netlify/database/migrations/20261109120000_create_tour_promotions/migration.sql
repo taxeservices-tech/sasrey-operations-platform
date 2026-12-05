@@ -1,5 +1,3 @@
-﻿BEGIN;
-
 CREATE TABLE IF NOT EXISTS public.tour_promotions (
     id BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
 
@@ -71,5 +69,3 @@ ON public.tour_promotions (LOWER(BTRIM(code)));
 CREATE INDEX IF NOT EXISTS
     tour_promotions_active_dates_idx
 ON public.tour_promotions (active, approved, starts_at, ends_at);
-
-COMMIT;

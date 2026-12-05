@@ -1,5 +1,3 @@
-﻿BEGIN;
-
 ALTER TABLE public.custom_tour_pricing_config
   ADD COLUMN IF NOT EXISTS private_excursion_buffer_minutes INTEGER NOT NULL DEFAULT 15,
   ADD COLUMN IF NOT EXISTS private_custom_tour_buffer_minutes INTEGER NOT NULL DEFAULT 30,
@@ -37,5 +35,3 @@ BEGIN
       CHECK (full_day_custom_tour_buffer_minutes BETWEEN 0 AND 1440);
   END IF;
 END $$;
-
-COMMIT;
