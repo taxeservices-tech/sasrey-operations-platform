@@ -1,3 +1,5 @@
+BEGIN;
+
 CREATE TABLE IF NOT EXISTS public.tour_promotion_redemptions (
     id BIGSERIAL PRIMARY KEY,
     promotion_code TEXT NOT NULL,
@@ -24,3 +26,5 @@ CREATE INDEX IF NOT EXISTS idx_tour_promotion_redemptions_code
 
 CREATE INDEX IF NOT EXISTS idx_tour_promotion_redemptions_status
     ON public.tour_promotion_redemptions (status);
+
+COMMIT;
